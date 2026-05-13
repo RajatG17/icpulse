@@ -1,1 +1,12 @@
 .venv/
+data/
+logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+.env.example
+.env
+.DS_Store
